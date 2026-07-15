@@ -41,7 +41,7 @@ This repo was wired to a locally available dependency tree so the app can run im
 
 ```bash
 cd ~/Developer/Swipe-Novel
-npm run dev
+pnpm run dev
 ```
 
 Then open the local Vite URL printed in the terminal, typically `http://localhost:5173`.
@@ -50,15 +50,15 @@ Then open the local Vite URL printed in the terminal, typically `http://localhos
 
 ```bash
 cd ~/Developer/Swipe-Novel
-npm install
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
 ### Production build
 
 ```bash
-npm run build
-npm run preview
+pnpm run build
+pnpm run preview
 ```
 
 ## Architecture Summary
@@ -98,8 +98,8 @@ The route layer resolves secrets at runtime with macOS `security find-generic-pa
 
 ## LAN Preview And HMR
 
-- `npm run dev` is the real-time path: Vite HMR stays active, so you can do agile iteration with instant refresh.
-- `npm run preview` is the built-output path: it is also exposed on the LAN, so you can check production-like output from another machine on the same network.
+- `pnpm run dev` is the real-time path: Vite HMR stays active, so you can do agile iteration with instant refresh.
+- `pnpm run preview` is the built-output path: it is also exposed on the LAN, so you can check production-like output from another machine on the same network.
 - Both servers are bound to `0.0.0.0`, so the app can be opened from other LAN devices with the host machine's IP.
 
 ## Demo Script
