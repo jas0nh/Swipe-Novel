@@ -4,7 +4,9 @@ A polished, offline-first product prototype that turns story discovery into a sw
 
 [Try the live prototype](https://swipe-novel.pages.dev/)
 
-**Project status:** active prototype
+**Project status:** active
+
+**Product maturity:** prototype — the interaction model is production-shaped, while story generation remains a deterministic local simulation.
 
 ![Swipe Novel discovery deck and reading workspace](public/swipe-novel-preview.png)
 
